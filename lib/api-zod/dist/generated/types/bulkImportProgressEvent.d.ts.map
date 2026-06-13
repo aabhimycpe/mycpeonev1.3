@@ -1,0 +1,1 @@
+{"version":3,"file":"bulkImportProgressEvent.d.ts","sourceRoot":"","sources":["../../../src/generated/types/bulkImportProgressEvent.ts"],"names":[],"mappings":"AAAA;;;;;;GAMG;AACH,OAAO,KAAK,EAAE,4BAA4B,EAAE,MAAM,gCAAgC,CAAC;AAEnF;;GAEG;AACH,MAAM,WAAW,uBAAuB;IACtC,QAAQ,EAAE,MAAM,CAAC;IACjB,KAAK,EAAE,4BAA4B,CAAC;CACrC"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"integrationProviderStatus.d.ts","sourceRoot":"","sources":["../../../src/generated/types/integrationProviderStatus.ts"],"names":[],"mappings":"AAAA;;;;;;GAMG;AACH,OAAO,KAAK,EAAE,+BAA+B,EAAE,MAAM,mCAAmC,CAAC;AAEzF,MAAM,WAAW,yBAAyB;IACxC,UAAU,EAAE,OAAO,CAAC;IACpB;;;SAGK;IACL,MAAM,CAAC,EAAE,+BAA+B,CAAC;IACzC,gBAAgB;IAChB,OAAO,EAAE,MAAM,GAAG,IAAI,CAAC;CACxB"}

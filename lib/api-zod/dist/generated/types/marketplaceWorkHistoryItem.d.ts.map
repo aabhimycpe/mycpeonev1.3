@@ -1,0 +1,1 @@
+{"version":3,"file":"marketplaceWorkHistoryItem.d.ts","sourceRoot":"","sources":["../../../src/generated/types/marketplaceWorkHistoryItem.ts"],"names":[],"mappings":"AAAA;;;;;;GAMG;AAEH,MAAM,WAAW,0BAA0B;IACzC,KAAK,EAAE,MAAM,CAAC;IACd,OAAO,EAAE,MAAM,CAAC;IAChB,SAAS,EAAE,MAAM,CAAC;IAClB,gBAAgB;IAChB,OAAO,EAAE,MAAM,GAAG,IAAI,CAAC;CACxB"}

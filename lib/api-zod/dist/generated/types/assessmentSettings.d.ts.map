@@ -1,0 +1,1 @@
+{"version":3,"file":"assessmentSettings.d.ts","sourceRoot":"","sources":["../../../src/generated/types/assessmentSettings.ts"],"names":[],"mappings":"AAAA;;;;;;GAMG;AACH,OAAO,KAAK,EAAE,iCAAiC,EAAE,MAAM,qCAAqC,CAAC;AAE7F,MAAM,WAAW,kBAAkB;IACjC,eAAe,EAAE,iCAAiC,CAAC;IACnD,gBAAgB;IAChB,gBAAgB,EAAE,MAAM,GAAG,IAAI,CAAC;CACjC"}

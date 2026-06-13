@@ -1,0 +1,1 @@
+{"version":3,"file":"getGmailAuthorizeUrlParams.d.ts","sourceRoot":"","sources":["../../../src/generated/types/getGmailAuthorizeUrlParams.ts"],"names":[],"mappings":"AAAA;;;;;;GAMG;AACH,OAAO,KAAK,EAAE,yBAAyB,EAAE,MAAM,6BAA6B,CAAC;AAE7E,MAAM,MAAM,0BAA0B,GAAG;IACzC,KAAK,CAAC,EAAE,yBAAyB,CAAC;CACjC,CAAC"}

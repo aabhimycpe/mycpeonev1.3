@@ -1,0 +1,1 @@
+{"version":3,"file":"tableConstructionColumn.d.ts","sourceRoot":"","sources":["../../../src/generated/types/tableConstructionColumn.ts"],"names":[],"mappings":"AAAA;;;;;;GAMG;AACH,OAAO,KAAK,EAAE,gCAAgC,EAAE,MAAM,oCAAoC,CAAC;AAE3F;;GAEG;AACH,MAAM,WAAW,uBAAuB;IACtC,EAAE,EAAE,MAAM,CAAC;IACX,KAAK,EAAE,MAAM,CAAC;IACd,SAAS,EAAE,gCAAgC,CAAC;IAC5C,OAAO,CAAC,EAAE,MAAM,EAAE,CAAC;CACpB"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"updateAssessmentSettingsInput.d.ts","sourceRoot":"","sources":["../../../src/generated/types/updateAssessmentSettingsInput.ts"],"names":[],"mappings":"AAAA;;;;;;GAMG;AACH,OAAO,KAAK,EAAE,4CAA4C,EAAE,MAAM,gDAAgD,CAAC;AAEnH,MAAM,WAAW,6BAA6B;IAC5C,eAAe,EAAE,4CAA4C,CAAC;IAC9D,gBAAgB;IAChB,gBAAgB,CAAC,EAAE,MAAM,GAAG,IAAI,CAAC;CAClC"}

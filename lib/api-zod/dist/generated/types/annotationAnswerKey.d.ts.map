@@ -1,0 +1,1 @@
+{"version":3,"file":"annotationAnswerKey.d.ts","sourceRoot":"","sources":["../../../src/generated/types/annotationAnswerKey.ts"],"names":[],"mappings":"AAAA;;;;;;GAMG;AACH,OAAO,KAAK,EAAE,gCAAgC,EAAE,MAAM,oCAAoC,CAAC;AAE3F;;GAEG;AACH,MAAM,WAAW,mBAAmB;IAClC,yEAAyE;IACzE,aAAa,EAAE,MAAM,EAAE,CAAC;IACxB,4EAA4E;IAC5E,oBAAoB,EAAE,MAAM,CAAC;IAC7B,aAAa,EAAE,gCAAgC,CAAC;CACjD"}

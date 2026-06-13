@@ -1,0 +1,1 @@
+{"version":3,"file":"upsertMicrosoft365OauthConfigInput.d.ts","sourceRoot":"","sources":["../../../../src/generated/types/types/upsertMicrosoft365OauthConfigInput.ts"],"names":[],"mappings":"AAAA;;;;;;GAMG;AAEH,MAAM,WAAW,kCAAkC;IACjD,QAAQ,EAAE,MAAM,CAAC;IACjB,YAAY,EAAE,MAAM,CAAC;IACrB,QAAQ,CAAC,EAAE,MAAM,CAAC;CACnB"}

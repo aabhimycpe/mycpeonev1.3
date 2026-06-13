@@ -1,0 +1,32 @@
+kind = "web"
+  previewPath = "/"
+  title = "MyCPE One"
+  version = "1.0.0"
+  id = "artifacts/mycpe-one"
+  router = "path"
+
+  [[integratedSkills]]
+  name = "react-vite"
+  version = "1.0.0"
+
+  [[services]]
+  name = "web"
+  paths = [ "/" ]
+  localPort = 24561
+
+  [services.development]
+  run = "pnpm --filter @workspace/mycpe-one run dev"
+
+  [services.production]
+  build = [ "pnpm", "--filter", "@workspace/mycpe-one", "run", "build" ]
+  publicDir = "artifacts/mycpe-one/dist/public"
+  serve = "static"
+
+  [[services.production.rewrites]]
+  from = "/*"
+  to = "/index.html"
+
+  [services.env]
+  PORT = "24561"
+  BASE_PATH = "/"
+  

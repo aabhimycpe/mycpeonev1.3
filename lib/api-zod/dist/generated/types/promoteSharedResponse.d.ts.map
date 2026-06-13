@@ -1,0 +1,1 @@
+{"version":3,"file":"promoteSharedResponse.d.ts","sourceRoot":"","sources":["../../../src/generated/types/promoteSharedResponse.ts"],"names":[],"mappings":"AAAA;;;;;;GAMG;AACH,OAAO,KAAK,EAAE,sBAAsB,EAAE,MAAM,0BAA0B,CAAC;AAEvE,MAAM,WAAW,qBAAqB;IACpC,EAAE,EAAE,OAAO,CAAC;IACZ,WAAW,EAAE,sBAAsB,CAAC;CACrC"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"platformDbBackupList.d.ts","sourceRoot":"","sources":["../../../src/generated/types/platformDbBackupList.ts"],"names":[],"mappings":"AAAA;;;;;;GAMG;AACH,OAAO,KAAK,EAAE,gBAAgB,EAAE,MAAM,oBAAoB,CAAC;AAE3D,MAAM,WAAW,oBAAoB;IACnC,OAAO,EAAE,gBAAgB,EAAE,CAAC;IAC5B,YAAY,EAAE,OAAO,CAAC;IACtB,gBAAgB;IAChB,UAAU,EAAE,MAAM,GAAG,IAAI,CAAC;CAC3B"}
